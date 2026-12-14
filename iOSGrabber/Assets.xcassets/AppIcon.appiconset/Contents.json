@@ -1,0 +1,44 @@
+{
+  "images": [
+    {
+      "filename": "icon_20.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "20x20"
+    },
+    {
+      "filename": "icon_40.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "40x40"
+    },
+    {
+      "filename": "icon_60.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "60x60"
+    },
+    {
+      "filename": "icon_120.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "120x120"
+    },
+    {
+      "filename": "icon_180.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "180x180"
+    },
+    {
+      "filename": "icon_1024.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "1024x1024"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
